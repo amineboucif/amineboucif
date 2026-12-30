@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="left">
+  <img src="./assets/name.svg" height="28" alt="Amine Boucif" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/decathlon-dark.svg" />
+    <img src="./assets/decathlon-light.svg" height="28" alt="Decathlon" />
+  </picture>
+  <br />
+  AI &amp; Software Engineer &nbsp;·&nbsp; Packaging &nbsp;·&nbsp; Lille, France
+</p>
 
-<!--
-**amineboucif/amineboucif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/rule.svg" width="100%" height="2" alt="" />
 
-Here are some ideas to get you started:
+### Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Work |
+| :--- | :--- |
+| **LLMs, RAG & MCP** | Multi-layer retrieval pipelines, semantic caching, and custom Model Context Protocol servers & hosts |
+| **Process Automation** | Event-driven workflows and autonomous agents automating packaging operations |
+| **Financial Anomaly Detection** | Statistical and ML monitoring over financial data streams to surface cost drift and outliers |
+| **AI-Augmented Engineering** | Agentic code review guardrails, clean architecture standards, and automated dev workflows |
+
+
+
+MSc Data & AI (Univ. Catholique de Lille × UPHF) &nbsp;·&nbsp; [amineboucif.com](https://www.amineboucif.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/amine-boucif-b82ab5247/)

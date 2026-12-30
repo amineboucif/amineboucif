@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 28" width="192" height="28">
+  <defs>
+    <style>
+      .name {
+        font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        letter-spacing: -0.6px;
+        fill: #141824;
+      }
+      .sep {
+        stroke: #3643BA;
+        stroke-opacity: 0.35;
+        stroke-width: 1.25;
+      }
+      @media (prefers-color-scheme: dark) {
+        .name { fill: #F2F4F8; }
+        .sep {
+          stroke: #FFFFFF;
+          stroke-opacity: 0.25;
+        }
+      }
+    </style>
+  </defs>
+  <text x="0" y="22.5" class="name">Amine Boucif</text>
+  <line x1="176" y1="5" x2="176" y2="23" class="sep" />
+</svg>

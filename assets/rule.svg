@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 2" width="100%" height="2" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .base { fill: #E6E8F0; }
+      .brand { fill: #3643BA; }
+      @media (prefers-color-scheme: dark) {
+        .base { fill: #222736; }
+        .brand { fill: #FFFFFF; }
+      }
+    </style>
+  </defs>
+  <rect class="base" x="0" y="0.5" width="900" height="1" />
+  <rect class="brand" x="0" y="0" width="84" height="2" />
+</svg>
